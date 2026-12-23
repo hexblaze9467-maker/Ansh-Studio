@@ -1,0 +1,1 @@
+module.exports={content:["./src/**/*.{ts,tsx}"],theme:{extend:{colors:{bg:"var(--bg)",ink:"var(--ink)",acc:"var(--accent)",cy:"var(--cyan)",surf:"var(--surface)"},fontFamily:{display:["var(--f-display)"],body:["var(--f-body)"]},borderRadius:{t:"var(--radius)"}}},plugins:[]}
